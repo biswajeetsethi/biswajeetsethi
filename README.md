@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Biswajeet Sethi - Technical Program Manager (Quality)"/>
+<img src="./assets/header.svg" width="100%" alt="Biswajeet Sethi - Technical Manager (Quality Engineering)"/>
 
 <br/>
 
@@ -105,6 +105,14 @@ Onsite-offshore teams and third-party vendor coordination.
 
 ## Skills & Domain
 
+<div align="center">
+
+<img src="./assets/banner.jpg" width="100%" alt="Program Test Manager - Banking and Insurance domain expert. AWS, Azure, Playwright, Selenium, MuleSoft, Salesforce, Oracle Banking Product"/>
+
+</div>
+
+<br/>
+
 <details open>
 <summary><b>🟣 Program & Delivery</b></summary>
 <br>
@@ -170,7 +178,7 @@ Onsite-offshore teams and third-party vendor coordination.
 
 | Period | Role | Company |
 |---|---|---|
-| 🟢 **Nov 2024 – Present** | Technical Program Manager (Quality) | Adactin |
+| 🟢 **Nov 2024 – Present** | Technical Manager (Quality Engineering) | Adactin |
 | Sep 2024 – Oct 2024 | Quality Engineering Manager | Adactin |
 | Mar 2022 – Sep 2024 | Quality Engineering Lead | Adactin |
 | Nov 2017 – Mar 2022 | Quality Lead / Functional Lead | Infosys |
@@ -215,8 +223,8 @@ I'm happy to talk about **release governance, quality engineering, QE transforma
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/biswajeetsethi1)
 [![Email](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sethibiswajeet1@gmail.com)
 
-<br/>
+<br/><br/>
 
-<sub>⭐ Quality is not an act, it is a habit. ⭐</sub>
+<img src="./assets/banner-dark.jpg" width="100%" alt="Quality engineering: defects, automation, mobile, cloud, integration, data and API testing"/>
 
 </div>
