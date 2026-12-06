@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:7F00FF,50:E100FF,100:00C6FF&height=220&section=header&text=Biswajeet%20Sethi&fontSize=54&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Technical%20Program%20Manager%20%E2%80%A2%20Quality%20Engineering&descSize=18&descAlignY=62" width="100%" alt="header"/>
-
-<a href="https://linkedin.com/in/biswajeetsethi1">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F72585&center=true&vCenter=true&width=760&lines=%F0%9F%9A%80+Delivering+quality+at+enterprise+scale;%F0%9F%9B%A1%EF%B8%8F+Release+governance+%26+Go%2FNo-Go+leadership;%F0%9F%8F%A6+Banking+%E2%80%A2+Mortgage+%E2%80%A2+Insurance+transformation;%F0%9F%A4%96+Test+automation+%7C+AI-assisted+testing+%7C+DevSecOps" alt="Typing SVG"/>
-</a>
+<img src="./assets/header.svg" width="100%" alt="Biswajeet Sethi - Technical Program Manager (Quality)"/>
 
 <br/>
 
@@ -18,13 +14,13 @@
 
 <br/>
 
-**[🏠 About](#-about-me)** &nbsp;•&nbsp; **[📊 Numbers](#-at-a-glance)** &nbsp;•&nbsp; **[🔄 How I Work](#-how-i-run-a-release)** &nbsp;•&nbsp; **[🛠️ Skills](#%EF%B8%8F-skills--domain)** &nbsp;•&nbsp; **[💼 Experience](#-experience)** &nbsp;•&nbsp; **[🤝 Connect](#-lets-connect)**
+**[About](#about-me)** &nbsp;•&nbsp; **[Numbers](#at-a-glance)** &nbsp;•&nbsp; **[How I Work](#how-i-run-a-release)** &nbsp;•&nbsp; **[Skills](#skills--domain)** &nbsp;•&nbsp; **[Experience](#experience)** &nbsp;•&nbsp; **[Connect](#lets-connect)**
 
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
 I'm a **Technical Program Manager (Quality)** with **13+ years** across core engineering, testing and delivery leadership, including **11+ years leading end-to-end QE delivery** on large-scale **Banking, Mortgage and Insurance** transformation programs.
 
@@ -32,11 +28,11 @@ I run an enterprise-level test squad and own **release management governance**, 
 
 > 🎯 *I turn Agile/SAFe delivery frameworks into executive-ready governance, so complex releases ship with confidence and predictability.*
 
-I work across **System, SIT, UAT, Performance and Automation** streams spanning **30+ interdependent applications**, with distributed onsite-offshore teams and third-party vendors, in regulated environments (**APRA, FATCA, SIRA, CPS 230**).
+I work across **System, SIT, UAT, Performance and Automation** streams spanning **30+ interdependent applications**, leading distributed onsite-offshore teams and third-party vendors in regulated environments (**APRA, FATCA, SIRA, CPS 230**).
 
 ---
 
-## 📊 At a Glance
+## At a Glance
 
 <div align="center">
 
@@ -49,7 +45,7 @@ I work across **System, SIT, UAT, Performance and Automation** streams spanning 
 
 ---
 
-## 🔄 How I Run a Release
+## How I Run a Release
 
 ```mermaid
 flowchart LR
@@ -72,7 +68,7 @@ flowchart LR
 
 ---
 
-## 🚀 What I Do
+## What I Do
 
 <table>
 <tr>
@@ -107,7 +103,7 @@ Onsite-offshore teams and third-party vendor coordination.
 
 ---
 
-## 🛠️ Skills & Domain
+## Skills & Domain
 
 <details open>
 <summary><b>🟣 Program & Delivery</b></summary>
@@ -127,7 +123,7 @@ Onsite-offshore teams and third-party vendor coordination.
 <summary><b>🟢 Quality Engineering & Testing</b></summary>
 <br>
 
-![QE Strategy](https://img.shields.io/badge/E2E%20QE%20Strategy-06D6A0?style=for-the-badge&logoColor=white)
+![QE Strategy](https://img.shields.io/badge/E2E%20QE%20Strategy-06D6A0?style=for-the-badge)
 ![Shift Left](https://img.shields.io/badge/Shift%20Left-2DC653?style=for-the-badge)
 ![Automation](https://img.shields.io/badge/Test%20Automation-00B4D8?style=for-the-badge)
 ![AI Testing](https://img.shields.io/badge/AI--Assisted%20Testing-9D4EDD?style=for-the-badge)
@@ -144,7 +140,7 @@ Onsite-offshore teams and third-party vendor coordination.
 ![APRA](https://img.shields.io/badge/APRA-0077B6?style=for-the-badge)
 ![FATCA](https://img.shields.io/badge/FATCA-023E8A?style=for-the-badge)
 ![SIRA](https://img.shields.io/badge/SIRA-0096C7?style=for-the-badge)
-![CPS 230](https://img.shields.io/badge/CPS%20230-48CAE4?style=for-the-badge&logoColor=black)
+![CPS 230](https://img.shields.io/badge/CPS%20230-48CAE4?style=for-the-badge)
 ![Core Banking](https://img.shields.io/badge/Core%20Banking-5E60CE?style=for-the-badge)
 ![Mortgage](https://img.shields.io/badge/Mortgage%20Lending-7400B8?style=for-the-badge)
 ![Insurance](https://img.shields.io/badge/Insurance-6930C3?style=for-the-badge)
@@ -170,11 +166,11 @@ Onsite-offshore teams and third-party vendor coordination.
 
 ---
 
-## 💼 Experience
+## Experience
 
 | Period | Role | Company |
 |---|---|---|
-| 🟢 **Nov 2024 – Present** | Program Manager | Adactin |
+| 🟢 **Nov 2024 – Present** | Technical Program Manager (Quality) | Adactin |
 | Sep 2024 – Oct 2024 | Quality Engineering Manager | Adactin |
 | Mar 2022 – Sep 2024 | Quality Engineering Lead | Adactin |
 | Nov 2017 – Mar 2022 | Quality Lead / Functional Lead | Infosys |
@@ -197,7 +193,7 @@ Onsite-offshore teams and third-party vendor coordination.
 
 ---
 
-## 🌱 Currently Focused On
+## Currently Focused On
 
 <div align="center">
 
@@ -210,7 +206,7 @@ Onsite-offshore teams and third-party vendor coordination.
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm happy to talk about **release governance, quality engineering, QE transformation and program delivery** in regulated industries.
 
@@ -219,8 +215,8 @@ I'm happy to talk about **release governance, quality engineering, QE transforma
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/biswajeetsethi1)
 [![Email](https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sethibiswajeet1@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile%20Views&color=7209B7&style=for-the-badge)
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,50:E100FF,100:7F00FF&height=120&section=footer" width="100%" alt="footer"/>
+<sub>⭐ Quality is not an act, it is a habit. ⭐</sub>
 
 </div>
