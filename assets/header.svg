@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Biswajeet Sethi, Technical Program Manager (Quality)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B1F"/>
+      <stop offset="55%" stop-color="#1B0B3B"/>
+      <stop offset="100%" stop-color="#062B4F"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#8FE9FF"/>
+      <stop offset="100%" stop-color="#FF7AC6"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00C6FF"/>
+      <stop offset="50%" stop-color="#B14DFF"/>
+      <stop offset="100%" stop-color="#F72585"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00C6FF"/>
+      <stop offset="100%" stop-color="#B14DFF"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+
+  <!-- glow orbs -->
+  <circle cx="1080" cy="70" r="90" fill="#B14DFF" opacity="0.28" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.18;0.38;0.18" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="90" cy="290" r="80" fill="#00C6FF" opacity="0.22" filter="url(#glow)">
+    <animate attributeName="opacity" values="0.15;0.32;0.15" dur="7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- decorative network (right) -->
+  <g stroke="#00C6FF" stroke-opacity="0.35" stroke-width="1.2" fill="none">
+    <path d="M1040 60 L1100 100 L1160 70"/>
+    <path d="M1100 100 L1090 170 L1150 200"/>
+    <path d="M1090 170 L1030 210"/>
+  </g>
+  <g fill="#8FE9FF">
+    <circle cx="1040" cy="60" r="4"><animate attributeName="r" values="3;6;3" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="1100" cy="100" r="5"><animate attributeName="r" values="4;7;4" dur="4s" repeatCount="indefinite"/></circle>
+    <circle cx="1160" cy="70" r="3.5"><animate attributeName="r" values="3;5.5;3" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1090" cy="170" r="4.5"><animate attributeName="r" values="3.5;6.5;3.5" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="1150" cy="200" r="3.5"><animate attributeName="r" values="3;5;3" dur="4.5s" repeatCount="indefinite"/></circle>
+    <circle cx="1030" cy="210" r="4"><animate attributeName="r" values="3;6;3" dur="3.8s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- logo: shield + tick -->
+  <g>
+    <path d="M110 70 L165 90 V135 C165 180 135 205 110 217 C85 205 55 180 55 135 V90 Z"
+          fill="#0B1230" stroke="url(#shield)" stroke-width="4">
+      <animate attributeName="stroke-opacity" values="0.7;1;0.7" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M85 138 L103 158 L137 116" fill="none" stroke="#06D6A0" stroke-width="9"
+          stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="100" stroke-dashoffset="100">
+      <animate attributeName="stroke-dashoffset" from="100" to="0" dur="1.2s" begin="0.3s" fill="freeze"/>
+    </path>
+  </g>
+
+  <!-- name + title -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="205" y="125" font-size="60" font-weight="800" fill="url(#name)" letter-spacing="2">
+      BISWAJEET SETHI
+      <animate attributeName="opacity" from="0" to="1" dur="1s" fill="freeze"/>
+    </text>
+    <rect x="205" y="138" width="0" height="4" rx="2" fill="url(#accent)">
+      <animate attributeName="width" from="0" to="300" dur="1.2s" begin="0.3s" fill="freeze"/>
+    </rect>
+    <text x="205" y="182" font-size="26" font-weight="600" fill="#BDEBFF">
+      Technical Program Manager • Quality Engineering
+      <animate attributeName="opacity" from="0" to="1" begin="0.5s" dur="1s" fill="freeze"/>
+    </text>
+
+    <!-- tag pills -->
+    <g font-size="15" font-weight="600" text-anchor="middle" fill="#FFFFFF">
+      <rect x="205" y="202" width="185" height="32" rx="16" fill="#7209B7" fill-opacity="0.85"/>
+      <text x="297" y="223">Release Governance</text>
+      <rect x="402" y="202" width="190" height="32" rx="16" fill="#4361EE" fill-opacity="0.85"/>
+      <text x="497" y="223">Banking &amp; Insurance</text>
+      <rect x="604" y="202" width="165" height="32" rx="16" fill="#0096C7" fill-opacity="0.85"/>
+      <text x="686" y="223">Test Automation</text>
+      <rect x="781" y="202" width="195" height="32" rx="16" fill="#F72585" fill-opacity="0.85"/>
+      <text x="878" y="223">AI-Assisted Testing</text>
+    </g>
+  </g>
+
+  <!-- release pipeline -->
+  <line x1="205" y1="272" x2="975" y2="272" stroke="url(#accent)" stroke-width="3" stroke-opacity="0.6"/>
+  <g fill="#0B1230" stroke="#8FE9FF" stroke-width="2.5">
+    <circle cx="205" cy="272" r="8"/>
+    <circle cx="397" cy="272" r="8"/>
+    <circle cx="590" cy="272" r="8"/>
+    <circle cx="782" cy="272" r="8"/>
+    <circle cx="975" cy="272" r="8" stroke="#06D6A0"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#BDEBFF" text-anchor="middle" font-weight="600">
+    <text x="205" y="302">Plan</text>
+    <text x="397" y="302">Test</text>
+    <text x="590" y="302">Triage</text>
+    <text x="782" y="302">Go / No-Go</text>
+    <text x="975" y="302">Release</text>
+  </g>
+  <circle r="6" fill="#FFFFFF">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M205 272 L975 272"/>
+  </circle>
+  <circle r="14" fill="#00C6FF" opacity="0.35" filter="url(#glow)">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M205 272 L975 272"/>
+  </circle>
+</svg>
