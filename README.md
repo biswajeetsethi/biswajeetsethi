@@ -176,15 +176,6 @@ Onsite-offshore teams and third-party vendor coordination.
 
 ## Experience
 
-| Period | Role | Company |
-|---|---|---|
-| 🟢 **Nov 2024 – Present** | Technical Manager (Quality Engineering) | Adactin |
-| Sep 2024 – Oct 2024 | Quality Engineering Manager | Adactin |
-| Mar 2022 – Sep 2024 | Quality Engineering Lead | Adactin |
-| Nov 2017 – Mar 2022 | Quality Lead / Functional Lead | Infosys |
-| Apr 2014 – Nov 2017 | Functional Analyst / Systems Engineer | Infosys |
-| Oct 2013 – Mar 2014 | Systems Engineer | Infosys |
-
 <details>
 <summary><b>🏆 Selected programs (click to expand)</b></summary>
 <br>
